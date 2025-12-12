@@ -2,9 +2,9 @@ const id = document.getElementById("adviceId");
 const text = document.getElementById("adviceText");
 const button = document.querySelector("button");
 
-async function adviceGetter() {
+function adviceGetter() {
 
-    await fetch("https://api.adviceslip.com/advice")
+    fetch("https://api.adviceslip.com/advice")
         .then(response => {
             if (response.ok) {
                 return response.json();
@@ -23,5 +23,6 @@ async function adviceGetter() {
 }
 
 adviceGetter();
+
 
 button.addEventListener("click", adviceGetter);
