@@ -1,6 +1,6 @@
 # Advice Generator
 
-<img width="1912" height="914" alt="screencapture-glp94-github-io-Contact-Form-2025-12-10-10_32_55" src="https://github.com/user-attachments/assets/9393d678-55df-4631-9427-a61852bb264a" />
+<img width="1912" height="914" alt="screencapture-glp94-github-io-Advice-Generator-2025-12-12-19_31_41" src="https://github.com/user-attachments/assets/be4fad78-8ae1-419c-9592-56ee113f7bba" />
 
 An advice generator from [FrontEnd Mentor](www.frontendmentor.io); It fetches data from the [Advice Slip API](https://api.adviceslip.com) and then shows the advice. Clicking the dice button will fetch another advice to show.
 
